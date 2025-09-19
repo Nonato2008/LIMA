@@ -1,0 +1,93 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+.titulo{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(78, 3, 147);  
+
+}
+
+.nome{
+    color:aliceblue;
+    justify-content: center;
+    display: flex;
+    background-color: rgb(86, 0, 132);
+}
+
+img{
+    height: 50%;
+    align-items: left;
+    bottom: 100px;
+    position: absolute;
+    padding: 50px;
+}
+
+.informacao{
+    color:aliceblue; 
+    position: absolute;
+    left: 400px; 
+    top: 300px;
+    width: 840px;
+    padding: 10px;
+    color: white;
+    background: linear-gradient(to bottom, #9c03c2, #2b035a);
+    display: flex;
+}
+
+sup{
+    background-color:#bcaa03;
+}
+
+.mais{
+    color:aliceblue;
+    height: 80%;
+    position: absolute;
+    display: flex;
+    top: 485px;
+    background: linear-gradient(to bottom, #9c03c2, #2b035a);
+    width: 1255px;
+    
+}
+
+.textinho{
+    color: azure;
+    top: 350px;
+    padding: 10px;
+    position: absolute;
+    display: flex;
+    background: linear-gradient(to bottom, #9c03c2, #2b035a);
+    width: 1235px;
+}
+
+footer{
+    background-color: #2c0e4e;
+    color: white;
+    text-align:center;
+    padding: 15px;
+    position: relative;
+    width:100%;
+    top: 1300px;
+}
+
+.estudo{
+    color:aliceblue;
+    height: 80%;
+    position: absolute;
+    display: flex;
+    top: 1000px;
+    background: linear-gradient(to bottom, #9c03c2, #2b035a);
+    width: 1255px;
+
+}
+
+.piscar {
+    animation: piscada 1s infinite; /* Duração: 1 segundo, repetição infinita */
+}
+
+@keyframes piscada {
+    0% { opacity: 1; }   /* Totalmente visível */
+    50% { opacity: 0; }  /* Invisível no meio */
+    100% { opacity: 1; } /* Visível novamente */
+}

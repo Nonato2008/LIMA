@@ -1,0 +1,151 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f8f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .titulo {
+            background-color: #2E8B57;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-bottom: 25px;
+        }
+        
+        .titulo h1 {
+            font-size: 36px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .titulo p {
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        .imagem {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .imagem img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            border: 5px solid #8B4513;
+        }
+        
+        .conteudo {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            background: white;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #2E8B57;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #D4B483;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 17px;
+        }
+        
+        .sobre {
+            border-left: 4px solid #2E8B57;
+        }
+        
+        .missao {
+            border-left: 4px solid #8B4513;
+        }
+        
+        .ajuda {
+            border-left: 4px solid #D4B483;
+        }
+        
+        .acoes {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        .acao-item {
+            background: #f0f7f0;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px;
+            text-align: center;
+            width: 200px;
+        }
+        
+        .acao-item h3 {
+            color: #2E8B57;
+            margin-bottom: 10px;
+        }
+        
+        .footer {
+            background-color: #3E2723;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            font-size: 16px;
+        }
+        
+        .footer-contato {
+            margin-top: 15px;
+        }
+        
+        .btn-doacao {
+            display: inline-block;
+            background-color: #8B4513;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+        
+        .btn-doacao:hover {
+            background-color: #6B3410;
+        }
+        
+@media (max-width: 600px) {
+  .titulo h1 {
+  font-size: 28px;
+  }
+}
+            
+section {
+  padding: 15px;
+}
+            
+.acoes {
+  flex-direction: column;
+  align-items: center;
+}
+            
+.acao-item {
+  width: 90%;
+  margin: 10px 0;
+}
